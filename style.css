@@ -1,0 +1,29 @@
+body{
+    background-color: cyan;
+}
+@media screen and (min-width: 2000px) and (max-width: 2500px){
+    body{
+        background-color: red;
+    }
+}
+
+@media screen and (min-width: 1475px) and (max-width: 1999px){
+    body{
+        background-color: rgb(47, 255, 113);
+    }
+}
+
+@media screen and (min-width: 900px) and (max-width: 1474px){
+    body{
+        background-color: orange;
+    }
+    #wi{
+        font-size: 30px;
+    }
+}
+
+@media screen and (min-width: 500px) and (max-width: 899px) and (min-height: 100px) and (max-height: 400px){
+    body{
+        background: linear-gradient(red, green)
+    }
+}
